@@ -1,3 +1,3 @@
 Welcome to the wildstar-mooooo wiki!
 
-Latest release: 13.3.mooo
+Latest release: 13.4.mooo
